@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", serif;
+  --font-sans: "Inter", sans-serif;
+  --color-luxury-charcoal: #0B0B0A;
+  --color-luxury-black: #141412;
+  --color-luxury-ivory: #F4F0E8;
+  --color-luxury-white: #FAF9F6;
+  --color-luxury-gold: #B9A47A;
+  --color-luxury-grey: #9B9890;
+  --color-luxury-olive: #33372F;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0B0B0A;
+}
+::-webkit-scrollbar-thumb {
+  background: #33372F;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #B9A47A;
+}
+
+/* Lenis or Native Smooth Scroll Fallback */
+html {
+  scroll-behavior: smooth;
+  background-color: #0B0B0A;
+  overflow-x: hidden;
+}
+
+/* Luxury glow / ambient light effects */
+.luxury-glow {
+  background: radial-gradient(circle at 50% 50%, rgba(185, 164, 122, 0.15) 0%, rgba(11, 11, 10, 0) 70%);
+}
+
+.luxury-glow-subtle {
+  background: radial-gradient(circle at 50% 50%, rgba(185, 164, 122, 0.05) 0%, rgba(11, 11, 10, 0) 100%);
+}
+
+/* Utility to hide scrollbar but maintain scrolling */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
+/* Text reveal clip-path */
+.clip-text-reveal {
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+}
+
+/* Noise overlay */
+.noise-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.015'/%3E%3C/svg%3E");
+  pointer-events: none;
+  z-index: 9999;
+}

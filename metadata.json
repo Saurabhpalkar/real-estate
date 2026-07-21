@@ -1,0 +1,6 @@
+{
+  "name": "Aurelia Heights",
+  "description": "A collection of thoughtfully designed luxury residences in Mumbai, where architecture, light, landscape, and modern living come together. The Art of Living Above.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
